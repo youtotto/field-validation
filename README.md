@@ -1,5 +1,9 @@
 # Field Validation Plugin for kintone
 
+## [v1.1.5 のダウンロード](https://github.com/youtotto/field-validation/releases/tag/v1.1.5)
+
+初回設定ガイドを追加しました。チェックを行う条件と、入力内容を確認するルールを順番に設定できます。周りの設定を見ながら、枠で示された項目を操作できます。途中で閉じた場合も、設定画面の「設定ガイドを表示」から手順1に戻れます。
+
 ## 公式リンク
 
 - [無料版の配布ページ](https://github.com/youtotto/field-validation)
@@ -153,15 +157,15 @@ THEN
 
 | ファイル | 用途 |
 |---|---|
-| `field-validation-1.1.2-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `field-validation-1.1.2-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
-| `field-validation-1.1.2-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
+| `field-validation-1.1.5-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `field-validation-1.1.5-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
+| `field-validation-1.1.5-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
 | `SHA256SUMS.txt` | 上記 ZIP の SHA-256 |
 
-kintone への読み込みは、kintone システム管理 →「プラグイン」→「読み込む」で `field-validation-1.1.2-free-plugin.zip` を ZIP のまま選びます。
+kintone への読み込みは、kintone システム管理 →「プラグイン」→「読み込む」で `field-validation-1.1.5-free-plugin.zip` を ZIP のまま選びます。
 
 1. Release から ZIP をダウンロード（bundle の場合は解凍）
 2. kintone管理画面 → プラグイン
-3. `field-validation-1.1.2-free-plugin.zip` を読み込み
+3. `field-validation-1.1.5-free-plugin.zip` を読み込み
 4. アプリへ適用
 
 ---
